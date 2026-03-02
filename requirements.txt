@@ -1,0 +1,14 @@
+# Data handling
+pandas==2.2.1
+numpy==1.26.4
+
+# Visualization
+matplotlib==3.8.3
+seaborn==0.12.2
+
+# Natural Language Processing
+nltk==3.9.1
+scikit-learn==1.4.2
+
+# Optional (if using advanced NLP or embeddings)
+textblob==0.17.1
